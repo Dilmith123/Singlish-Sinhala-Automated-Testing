@@ -1,0 +1,557 @@
+
+        <!DOCTYPE html>
+        <html lang="en">
+        <head>
+            <meta charset="UTF-8">
+            <meta name="viewport" content="width=device-width, initial-scale=1.0">
+            <title>Test Execution Report</title>
+            <style>
+                body { 
+                    font-family: Arial, sans-serif; 
+                    background-color: #f4f7f9; 
+                    color: #333; 
+                    margin: 0;
+                    padding: 20px;
+                }
+                .container { 
+                    max-width: 1100px; 
+                    margin: 0 auto; 
+                    background: #fff;
+                    padding: 30px;
+                    border-radius: 8px;
+                    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+                }
+                h1 { color: #2c3e50; border-bottom: 2px solid #3498db; padding-bottom: 10px; }
+                .summary { 
+                    display: flex; 
+                    justify-content: space-between;
+                    background: #ecf0f1;
+                    padding: 15px;
+                    border-radius: 5px;
+                    margin: 20px 0;
+                }
+                .summary-item { text-align: center; flex: 1; }
+                .summary-item strong { display: block; font-size: 1.2em; color: #2980b9; }
+                
+                table { width: 100%; border-collapse: collapse; margin-top: 25px; }
+                th, td { padding: 12px; text-align: left; border-bottom: 1px solid #ddd; }
+                th { background-color: #34495e; color: white; font-weight: normal; }
+                
+                .status-pass { color: #27ae60; font-weight: bold; }
+                .status-fail { color: #e74c3c; font-weight: bold; }
+                
+                code { 
+                    background: #f8f8f8; 
+                    padding: 2px 4px; 
+                    border-radius: 3px; 
+                    font-family: monospace;
+                    font-size: 0.9em;
+                }
+                
+                .screenshot-link { color: #3498db; text-decoration: none; }
+                .screenshot-link:hover { text-decoration: underline; }
+                
+                .meta-info { font-size: 0.85em; color: #7f8c8d; margin-top: 5px; }
+            </style>
+        </head>
+        <body>
+            <div class="container">
+                <h1>Translation Test Results</h1>
+                <div class="meta-info">
+                    Execution Time: 1/31/2026, 4:07:19 PM | 
+                    Total Duration: 147.01s
+                </div>
+
+                <div class="summary">
+                    <div class="summary-item">
+                        <strong>35</strong>
+                        Total Tests
+                    </div>
+                    <div class="summary-item">
+                        <strong style="color: #27ae60;">35</strong>
+                        Passed
+                    </div>
+                    <div class="summary-item">
+                        <strong style="color: #e74c3c;">0</strong>
+                        Failed
+                    </div>
+                    <div class="summary-item">
+                        <strong>100.00%</strong>
+                        Pass Rate
+                    </div>
+                </div>
+
+                <table>
+                    <thead>
+                        <tr>
+                            <th>TC ID</th>
+                            <th>Test Name</th>
+                            <th>Input Sample</th>
+                            <th>Output Sample</th>
+                            <th>Status</th>
+                            <th>Artifacts</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        
+                        <tr>
+                            <td>Pos_Fun_0001</td>
+                            <td>Simple sentence conversion</td>
+                            <td><code>mama gedhara yanavaa</code></td>
+                            <td><code>මම ගෙදර යනවා</code></td>
+                            <td class="status-pass">
+                                Pass
+                            </td>
+                            <td>
+                                -
+                            </td>
+                        </tr>
+                        
+                        <tr>
+                            <td>Pos_Fun_0002</td>
+                            <td>Compound sentence handling</td>
+                            <td><code>mama gedhara yanavaa...</code></td>
+                            <td><code>මම ගෙදර යනවා, හැබැයි...</code></td>
+                            <td class="status-pass">
+                                Pass
+                            </td>
+                            <td>
+                                -
+                            </td>
+                        </tr>
+                        
+                        <tr>
+                            <td>Pos_Fun_0003</td>
+                            <td>Complex conditional sentence</td>
+                            <td><code>oya enavaanam mama b...</code></td>
+                            <td><code>ඔය එනවානම් මම බලන් ඉ...</code></td>
+                            <td class="status-pass">
+                                Pass
+                            </td>
+                            <td>
+                                -
+                            </td>
+                        </tr>
+                        
+                        <tr>
+                            <td>Pos_Fun_0004</td>
+                            <td>Interrogative greeting</td>
+                            <td><code>oyaata kohomadha?</code></td>
+                            <td><code>ඔයාට කොහොමද?</code></td>
+                            <td class="status-pass">
+                                Pass
+                            </td>
+                            <td>
+                                -
+                            </td>
+                        </tr>
+                        
+                        <tr>
+                            <td>Pos_Fun_0005</td>
+                            <td>Imperative command</td>
+                            <td><code>vahaama enna</code></td>
+                            <td><code>වහාම එන්න</code></td>
+                            <td class="status-pass">
+                                Pass
+                            </td>
+                            <td>
+                                -
+                            </td>
+                        </tr>
+                        
+                        <tr>
+                            <td>Pos_Fun_0006</td>
+                            <td>Positive present tense</td>
+                            <td><code>mama ehema karanavaa...</code></td>
+                            <td><code>මම එහෙම කරනවා.</code></td>
+                            <td class="status-pass">
+                                Pass
+                            </td>
+                            <td>
+                                -
+                            </td>
+                        </tr>
+                        
+                        <tr>
+                            <td>Pos_Fun_0007</td>
+                            <td>Negative future tense</td>
+                            <td><code>mama ehema karannee ...</code></td>
+                            <td><code>මම එහෙම කරන්නේ නැහැ.</code></td>
+                            <td class="status-pass">
+                                Pass
+                            </td>
+                            <td>
+                                -
+                            </td>
+                        </tr>
+                        
+                        <tr>
+                            <td>Pos_Fun_0008</td>
+                            <td>Greeting response</td>
+                            <td><code>aayuboovan!</code></td>
+                            <td><code>ආයුබෝවන්!</code></td>
+                            <td class="status-pass">
+                                Pass
+                            </td>
+                            <td>
+                                -
+                            </td>
+                        </tr>
+                        
+                        <tr>
+                            <td>Pos_Fun_0009</td>
+                            <td>Polite request</td>
+                            <td><code>karuNaakaralaa mata ...</code></td>
+                            <td><code>කරුණාකරලා මට පොඩි උද...</code></td>
+                            <td class="status-pass">
+                                Pass
+                            </td>
+                            <td>
+                                -
+                            </td>
+                        </tr>
+                        
+                        <tr>
+                            <td>Pos_Fun_0010</td>
+                            <td>Informal command</td>
+                            <td><code>eeka dhenna.</code></td>
+                            <td><code>ඒක දෙන්න.</code></td>
+                            <td class="status-pass">
+                                Pass
+                            </td>
+                            <td>
+                                -
+                            </td>
+                        </tr>
+                        
+                        <tr>
+                            <td>Pos_Fun_0011</td>
+                            <td>Day-to-day expression</td>
+                            <td><code>mata nidhimathayi.</code></td>
+                            <td><code>මට නිදිමතයි.</code></td>
+                            <td class="status-pass">
+                                Pass
+                            </td>
+                            <td>
+                                -
+                            </td>
+                        </tr>
+                        
+                        <tr>
+                            <td>Pos_Fun_0012</td>
+                            <td>Multi-word collocation</td>
+                            <td><code>mata oona</code></td>
+                            <td><code>මට ඕන</code></td>
+                            <td class="status-pass">
+                                Pass
+                            </td>
+                            <td>
+                                -
+                            </td>
+                        </tr>
+                        
+                        <tr>
+                            <td>Pos_Fun_0013</td>
+                            <td>Proper spacing</td>
+                            <td><code>mama gedhara yanavaa...</code></td>
+                            <td><code>මම ගෙදර යනවා.</code></td>
+                            <td class="status-pass">
+                                Pass
+                            </td>
+                            <td>
+                                -
+                            </td>
+                        </tr>
+                        
+                        <tr>
+                            <td>Pos_Fun_0014</td>
+                            <td>Repeated emphasis</td>
+                            <td><code>hari hari</code></td>
+                            <td><code>හරි හරි</code></td>
+                            <td class="status-pass">
+                                Pass
+                            </td>
+                            <td>
+                                -
+                            </td>
+                        </tr>
+                        
+                        <tr>
+                            <td>Pos_Fun_0015</td>
+                            <td>Past tense singular</td>
+                            <td><code>mama iiyee gedhara g...</code></td>
+                            <td><code>මම ඊයේ ගෙදර ගියා.</code></td>
+                            <td class="status-pass">
+                                Pass
+                            </td>
+                            <td>
+                                -
+                            </td>
+                        </tr>
+                        
+                        <tr>
+                            <td>Pos_Fun_0016</td>
+                            <td>Present plural</td>
+                            <td><code>api kaeema kanavaa.</code></td>
+                            <td><code>අපි කෑම කනවා.</code></td>
+                            <td class="status-pass">
+                                Pass
+                            </td>
+                            <td>
+                                -
+                            </td>
+                        </tr>
+                        
+                        <tr>
+                            <td>Pos_Fun_0017</td>
+                            <td>Future plural</td>
+                            <td><code>api yamu.</code></td>
+                            <td><code>අපි යමු.</code></td>
+                            <td class="status-pass">
+                                Pass
+                            </td>
+                            <td>
+                                -
+                            </td>
+                        </tr>
+                        
+                        <tr>
+                            <td>Pos_Fun_0018</td>
+                            <td>Mixed English brands</td>
+                            <td><code>Zoom meeting ekak th...</code></td>
+                            <td><code>Zoom meeting එකක් ති...</code></td>
+                            <td class="status-pass">
+                                Pass
+                            </td>
+                            <td>
+                                -
+                            </td>
+                        </tr>
+                        
+                        <tr>
+                            <td>Pos_Fun_0019</td>
+                            <td>Places and English words</td>
+                            <td><code>siiyaa Colombo yanna...</code></td>
+                            <td><code>සීයා Colombo යන්න හද...</code></td>
+                            <td class="status-pass">
+                                Pass
+                            </td>
+                            <td>
+                                -
+                            </td>
+                        </tr>
+                        
+                        <tr>
+                            <td>Pos_Fun_0020</td>
+                            <td>Abbreviations</td>
+                            <td><code>PIN OTP</code></td>
+                            <td><code>PIN OTP</code></td>
+                            <td class="status-pass">
+                                Pass
+                            </td>
+                            <td>
+                                -
+                            </td>
+                        </tr>
+                        
+                        <tr>
+                            <td>Pos_Fun_0021</td>
+                            <td>Currency</td>
+                            <td><code>Rs. 5343</code></td>
+                            <td><code>Rs. 5343</code></td>
+                            <td class="status-pass">
+                                Pass
+                            </td>
+                            <td>
+                                -
+                            </td>
+                        </tr>
+                        
+                        <tr>
+                            <td>Pos_Fun_0022</td>
+                            <td>Multiple spaces</td>
+                            <td><code>mama gedhara yanavaa...</code></td>
+                            <td><code>මම ගෙදර යනවා.</code></td>
+                            <td class="status-pass">
+                                Pass
+                            </td>
+                            <td>
+                                -
+                            </td>
+                        </tr>
+                        
+                        <tr>
+                            <td>Pos_Fun_0023</td>
+                            <td>Long paragraph input</td>
+                            <td><code>dhitvaa suLi kuNaatu...</code></td>
+                            <td><code>දිට්වා සුළි කුණාටුව....</code></td>
+                            <td class="status-pass">
+                                Pass
+                            </td>
+                            <td>
+                                -
+                            </td>
+                        </tr>
+                        
+                        <tr>
+                            <td>Pos_Fun_0024</td>
+                            <td>Punctuation variety</td>
+                            <td><code>hari? (oyaa)</code></td>
+                            <td><code>හරි? (ඔයා)</code></td>
+                            <td class="status-pass">
+                                Pass
+                            </td>
+                            <td>
+                                -
+                            </td>
+                        </tr>
+                        
+                        <tr>
+                            <td>Neg_Fun_0001</td>
+                            <td>Joined words no spaces</td>
+                            <td><code>mamagedharayanavaa</code></td>
+                            <td><code>මමගෙදරයනවා</code></td>
+                            <td class="status-pass">
+                                Pass
+                            </td>
+                            <td>
+                                -
+                            </td>
+                        </tr>
+                        
+                        <tr>
+                            <td>Neg_Fun_0002</td>
+                            <td>Heavy slang</td>
+                            <td><code>ela machan! supiri!!</code></td>
+                            <td><code>එල මචන්! සුපිරි!!</code></td>
+                            <td class="status-pass">
+                                Pass
+                            </td>
+                            <td>
+                                -
+                            </td>
+                        </tr>
+                        
+                        <tr>
+                            <td>Neg_Fun_0003</td>
+                            <td>Chat shorthand</td>
+                            <td><code>thnx bn</code></td>
+                            <td><code>ත්නx බ්න්</code></td>
+                            <td class="status-pass">
+                                Pass
+                            </td>
+                            <td>
+                                -
+                            </td>
+                        </tr>
+                        
+                        <tr>
+                            <td>Neg_Fun_0004</td>
+                            <td>No space</td>
+                            <td><code>mama gedara yanava.o...</code></td>
+                            <td><code>මම ගෙඩර යනව.ඔය එනවඩ?</code></td>
+                            <td class="status-pass">
+                                Pass
+                            </td>
+                            <td>
+                                -
+                            </td>
+                        </tr>
+                        
+                        <tr>
+                            <td>Neg_Fun_0005</td>
+                            <td>Sentence convert Inconsistent</td>
+                            <td><code>kawuda a wade kare</code></td>
+                            <td><code>කwඋඩ a wade කරෙ</code></td>
+                            <td class="status-pass">
+                                Pass
+                            </td>
+                            <td>
+                                -
+                            </td>
+                        </tr>
+                        
+                        <tr>
+                            <td>Neg_Fun_0006</td>
+                            <td>Repeated slang emphasis</td>
+                            <td><code>ayi ayi mokada</code></td>
+                            <td><code>අයි අයි මොකඩ</code></td>
+                            <td class="status-pass">
+                                Pass
+                            </td>
+                            <td>
+                                -
+                            </td>
+                        </tr>
+                        
+                        <tr>
+                            <td>Neg_Fun_0007</td>
+                            <td>abbreviations</td>
+                            <td><code>ASAP</code></td>
+                            <td><code>ASAP</code></td>
+                            <td class="status-pass">
+                                Pass
+                            </td>
+                            <td>
+                                -
+                            </td>
+                        </tr>
+                        
+                        <tr>
+                            <td>Neg_Fun_0008</td>
+                            <td>Polite with slang</td>
+                            <td><code>karunakarala... Kiya...</code></td>
+                            <td><code>කරුනකරල... ඛියහන්කො</code></td>
+                            <td class="status-pass">
+                                Pass
+                            </td>
+                            <td>
+                                -
+                            </td>
+                        </tr>
+                        
+                        <tr>
+                            <td>Neg_Fun_0009</td>
+                            <td>Negation with joined</td>
+                            <td><code>dhanneenaee</code></td>
+                            <td><code>දන්නේනෑ</code></td>
+                            <td class="status-pass">
+                                Pass
+                            </td>
+                            <td>
+                                -
+                            </td>
+                        </tr>
+                        
+                        <tr>
+                            <td>Neg_Fun_0010</td>
+                            <td>Mixed case English abbreviation</td>
+                            <td><code>Hello oyata kohomada</code></td>
+                            <td><code>Hello ඔයට කොහොමඩ</code></td>
+                            <td class="status-pass">
+                                Pass
+                            </td>
+                            <td>
+                                -
+                            </td>
+                        </tr>
+                        
+                        <tr>
+                            <td>Pos_UI_0001</td>
+                            <td>Real-time output update</td>
+                            <td><code>mama gedhara yanavaa</code></td>
+                            <td><code>Real-time update ver...</code></td>
+                            <td class="status-pass">
+                                Pass
+                            </td>
+                            <td>
+                                -
+                            </td>
+                        </tr>
+                        
+                    </tbody>
+                </table>
+            </div>
+        </body>
+        </html>
+        

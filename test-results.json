@@ -1,0 +1,337 @@
+{
+  "config": {
+    "configFile": "E:\\Desktop\\Dilmith\\Dilmith\\singlish-sinhala-playwright-tests\\playwright.config.ts",
+    "rootDir": "E:/Desktop/Dilmith/Dilmith/singlish-sinhala-playwright-tests/src/tests",
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "E:/Desktop/Dilmith/Dilmith/singlish-sinhala-playwright-tests/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "",
+        "name": "",
+        "testDir": "E:/Desktop/Dilmith/Dilmith/singlish-sinhala-playwright-tests/src/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 60000
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "json",
+        {
+          "outputFile": "test-results.json"
+        }
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "runAgents": "none",
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "missing",
+    "updateSourceMethod": "3way",
+    "version": "1.58.0",
+    "workers": 4,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "playwright-tests.spec.js",
+      "file": "playwright-tests.spec.js",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "Translation System Tests",
+          "file": "playwright-tests.spec.js",
+          "line": 47,
+          "column": 6,
+          "specs": [
+            {
+              "title": "Positive functional test cases",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 300000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 129692,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "steps": [
+                        {
+                          "title": "Test Pos_Fun_0001: Simple sentence conversion",
+                          "duration": 3603
+                        },
+                        {
+                          "title": "Test Pos_Fun_0002: Compound sentence handling",
+                          "duration": 3587
+                        },
+                        {
+                          "title": "Test Pos_Fun_0003: Complex conditional sentence",
+                          "duration": 6564
+                        },
+                        {
+                          "title": "Test Pos_Fun_0004: Interrogative greeting",
+                          "duration": 3591
+                        },
+                        {
+                          "title": "Test Pos_Fun_0005: Imperative command",
+                          "duration": 6526
+                        },
+                        {
+                          "title": "Test Pos_Fun_0006: Positive present tense",
+                          "duration": 6514
+                        },
+                        {
+                          "title": "Test Pos_Fun_0007: Negative future tense",
+                          "duration": 6508
+                        },
+                        {
+                          "title": "Test Pos_Fun_0008: Greeting response",
+                          "duration": 3586
+                        },
+                        {
+                          "title": "Test Pos_Fun_0009: Polite request",
+                          "duration": 6536
+                        },
+                        {
+                          "title": "Test Pos_Fun_0010: Informal command",
+                          "duration": 6529
+                        },
+                        {
+                          "title": "Test Pos_Fun_0011: Day-to-day expression",
+                          "duration": 6527
+                        },
+                        {
+                          "title": "Test Pos_Fun_0012: Multi-word collocation",
+                          "duration": 6489
+                        },
+                        {
+                          "title": "Test Pos_Fun_0013: Proper spacing",
+                          "duration": 6496
+                        },
+                        {
+                          "title": "Test Pos_Fun_0014: Repeated emphasis",
+                          "duration": 3572
+                        },
+                        {
+                          "title": "Test Pos_Fun_0015: Past tense singular",
+                          "duration": 3572
+                        },
+                        {
+                          "title": "Test Pos_Fun_0016: Present plural",
+                          "duration": 3585
+                        },
+                        {
+                          "title": "Test Pos_Fun_0017: Future plural",
+                          "duration": 6537
+                        },
+                        {
+                          "title": "Test Pos_Fun_0018: Mixed English brands",
+                          "duration": 6491
+                        },
+                        {
+                          "title": "Test Pos_Fun_0019: Places and English words",
+                          "duration": 3568
+                        },
+                        {
+                          "title": "Test Pos_Fun_0020: Abbreviations",
+                          "duration": 3571
+                        },
+                        {
+                          "title": "Test Pos_Fun_0021: Currency",
+                          "duration": 3565
+                        },
+                        {
+                          "title": "Test Pos_Fun_0022: Multiple spaces",
+                          "duration": 3565
+                        },
+                        {
+                          "title": "Test Pos_Fun_0023: Long paragraph input",
+                          "duration": 3570
+                        },
+                        {
+                          "title": "Test Pos_Fun_0024: Punctuation variety",
+                          "duration": 6507
+                        },
+                        {
+                          "title": "Test Pos_UI_0001: Real-time output update",
+                          "duration": 3583
+                        }
+                      ],
+                      "startTime": "2026-01-31T10:32:23.985Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "8de820c49346a9106307-dde87d80d541089c17a6",
+              "file": "playwright-tests.spec.js",
+              "line": 99,
+              "column": 5
+            },
+            {
+              "title": "Negative functional test cases",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 300000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 48272,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "steps": [
+                        {
+                          "title": "Test Neg_Fun_0001: Joined words no spaces",
+                          "duration": 2598
+                        },
+                        {
+                          "title": "Test Neg_Fun_0002: Heavy slang",
+                          "duration": 7066
+                        },
+                        {
+                          "title": "Test Neg_Fun_0003: Chat shorthand",
+                          "duration": 2563
+                        },
+                        {
+                          "title": "Test Neg_Fun_0004: No space",
+                          "duration": 2575
+                        },
+                        {
+                          "title": "Test Neg_Fun_0005: Sentence convert Inconsistent",
+                          "duration": 2573
+                        },
+                        {
+                          "title": "Test Neg_Fun_0006: Repeated slang emphasis",
+                          "duration": 6701
+                        },
+                        {
+                          "title": "Test Neg_Fun_0007: abbreviations",
+                          "duration": 6564
+                        },
+                        {
+                          "title": "Test Neg_Fun_0008: Polite with slang",
+                          "duration": 2590
+                        },
+                        {
+                          "title": "Test Neg_Fun_0009: Negation with joined",
+                          "duration": 6634
+                        },
+                        {
+                          "title": "Test Neg_Fun_0010: Mixed case English abbreviation",
+                          "duration": 6577
+                        }
+                      ],
+                      "startTime": "2026-01-31T10:34:34.461Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "8de820c49346a9106307-2671d326116923186617",
+              "file": "playwright-tests.spec.js",
+              "line": 135,
+              "column": 5
+            },
+            {
+              "title": "UI test - Real-time update",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 7853,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "steps": [
+                        {
+                          "title": "Verify real-time conversion",
+                          "duration": 6050
+                        }
+                      ],
+                      "startTime": "2026-01-31T10:35:22.746Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "8de820c49346a9106307-905ab5eef012eef393c1",
+              "file": "playwright-tests.spec.js",
+              "line": 162,
+              "column": 5
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-01-31T10:32:21.166Z",
+    "duration": 189508.10100000002,
+    "expected": 3,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  }
+}

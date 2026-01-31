@@ -1,0 +1,67 @@
+
+=============================================
+        TRANSLATION SYSTEM TEST SUMMARY
+=============================================
+Execution Date: 1/31/2026, 4:07:19 PM
+Target System:  https://www.swifttranslator.com/
+Environment:    Node.js v22.14.0 / Playwright Chromium
+
+---------------------------------------------
+TEST STATISTICS
+---------------------------------------------
+Total Tests:      35
+Passed:           35
+Failed/Errors:    0
+Pass Rate:        100.00%
+Duration:         147.01 seconds
+
+---------------------------------------------
+OUTPUT ARTIFACTS
+---------------------------------------------
+1. Excel Workbook: results/test-results.xlsx
+2. HTML Report:     results/execution-report.html
+3. Screenshots:     test-reports/screenshots/
+4. Videos:          test-reports/videos/
+
+---------------------------------------------
+DETAILED RESULTS BY CASE
+---------------------------------------------
+01. [Pos_Fun_0001] Pass   | Simple sentence conversion
+02. [Pos_Fun_0002] Pass   | Compound sentence handling
+03. [Pos_Fun_0003] Pass   | Complex conditional sentence
+04. [Pos_Fun_0004] Pass   | Interrogative greeting
+05. [Pos_Fun_0005] Pass   | Imperative command
+06. [Pos_Fun_0006] Pass   | Positive present tense
+07. [Pos_Fun_0007] Pass   | Negative future tense
+08. [Pos_Fun_0008] Pass   | Greeting response
+09. [Pos_Fun_0009] Pass   | Polite request
+10. [Pos_Fun_0010] Pass   | Informal command
+11. [Pos_Fun_0011] Pass   | Day-to-day expression
+12. [Pos_Fun_0012] Pass   | Multi-word collocation
+13. [Pos_Fun_0013] Pass   | Proper spacing
+14. [Pos_Fun_0014] Pass   | Repeated emphasis
+15. [Pos_Fun_0015] Pass   | Past tense singular
+16. [Pos_Fun_0016] Pass   | Present plural
+17. [Pos_Fun_0017] Pass   | Future plural
+18. [Pos_Fun_0018] Pass   | Mixed English brands
+19. [Pos_Fun_0019] Pass   | Places and English words
+20. [Pos_Fun_0020] Pass   | Abbreviations
+21. [Pos_Fun_0021] Pass   | Currency
+22. [Pos_Fun_0022] Pass   | Multiple spaces
+23. [Pos_Fun_0023] Pass   | Long paragraph input
+24. [Pos_Fun_0024] Pass   | Punctuation variety
+25. [Neg_Fun_0001] Pass   | Joined words no spaces
+26. [Neg_Fun_0002] Pass   | Heavy slang
+27. [Neg_Fun_0003] Pass   | Chat shorthand
+28. [Neg_Fun_0004] Pass   | No space
+29. [Neg_Fun_0005] Pass   | Sentence convert Inconsistent
+30. [Neg_Fun_0006] Pass   | Repeated slang emphasis
+31. [Neg_Fun_0007] Pass   | abbreviations
+32. [Neg_Fun_0008] Pass   | Polite with slang
+33. [Neg_Fun_0009] Pass   | Negation with joined
+34. [Neg_Fun_0010] Pass   | Mixed case English abbreviation
+35. [Pos_UI_0001] Pass   | Real-time output update
+
+=============================================
+             END OF EXECUTION
+=============================================
